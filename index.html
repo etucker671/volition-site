@@ -42,15 +42,25 @@
         .email-container {
             height: 25vh; /* Takes up the bottom 25% of the screen */
             display: flex;
-            justify-content: center;
-            align-items: flex-start; /* Aligns email to the top of this bottom section */
+            flex-direction: column; /* Stacks the tagline above the email */
+            justify-content: flex-start; /* Places them at the top of this bottom section */
+            align-items: center; /* Centers them horizontally */
+        }
+
+        /* Tagline above the email link */
+        .tagline {
+            color: #ffffff;
+            font-weight: bold;
+            font-size: 1.04rem; /* A little bigger than the email link (0.8rem) */
+            letter-spacing: 1px;
+            margin: 0 0 1.04rem 0; /* Gap below the tagline: about one line of space */
         }
 
         /* Styling your email link */
         .email-link {
             color: #ffffff;
             text-decoration: none;
-            font-size: 1.1rem;
+            font-size: 0.8rem;
             letter-spacing: 1px;
             opacity: 0.8;
             transition: opacity 0.2s ease;
@@ -73,6 +83,7 @@
 
     <!-- 2. Bottom Section: Email Link 3/4 down the page -->
     <div class="email-container">
+        <p class="tagline">BETTER DECISIONS. EVERY DAY. BY DESIGN.</p>
         <a class="email-link" href="mailto:info@volitiondynamics.com">info@volitiondynamics.com</a>
     </div>
 
