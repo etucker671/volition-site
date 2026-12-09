@@ -23,7 +23,7 @@
             box-sizing: border-box;
         }
 
-        /* Container for the logo - perfectly centered */
+        /* Container for the logo - fills the whole page, so the logo sits at its exact center */
         .logo-container {
             flex-grow: 1;
             display: flex;
@@ -40,6 +40,11 @@
 
         /* Container pushed down to exactly 75% (3/4) of the page height */
         .email-container {
+            /* Taken out of the normal layout so the logo can center on the full page */
+            position: absolute;
+            top: 75vh; /* Starts 3/4 of the way down the screen */
+            left: 0;
+            right: 0;
             height: 25vh; /* Takes up the bottom 25% of the screen */
             display: flex;
             flex-direction: column; /* Stacks the tagline above the email */
